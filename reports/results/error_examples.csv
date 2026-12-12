@@ -1,0 +1,13 @@
+cause,true_label,model_said,distance,row_in_set
+Known sample given wrong class,BENIGN,DoS Hulk,0.8052568,2503
+Known sample given wrong class,BENIGN,PortScan,0.6727807,107
+Known sample given wrong class,BENIGN,FTP-Patator,0.75824624,5822
+Known sample wrongly rejected,BENIGN,SSH-Patator,1.2751933,2171
+Known sample wrongly rejected,BENIGN,SSH-Patator,1.2823212,5556
+Known sample wrongly rejected,SSH-Patator,SSH-Patator,1.2603498,805
+Unknown accepted as BENIGN,DoS GoldenEye,BENIGN,1.1685483,10453
+Unknown accepted as BENIGN,DDoS,BENIGN,1.1385429,4636
+Unknown accepted as BENIGN,DoS GoldenEye,BENIGN,0.46966806,13189
+Unknown accepted as DoS Hulk,DDoS,DoS Hulk,1.0814227,3525
+Unknown accepted as DoS Hulk,DoS GoldenEye,DoS Hulk,1.1339017,17958
+Unknown accepted as DoS Hulk,DoS GoldenEye,DoS Hulk,1.1328912,10256

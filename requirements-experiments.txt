@@ -1,0 +1,5 @@
+numpy==2.4.6
+pandas==2.2.3
+streamlit==1.68.0
+torch==2.14.1+cu130
+scikit-learn==1.6.1

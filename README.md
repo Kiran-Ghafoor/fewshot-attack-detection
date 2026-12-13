@@ -4,7 +4,7 @@ CS-451 Artificial Intelligence | Track A (Research and Development) | IIUI
 Team: Kiran Ghafoor and Aadila Asif
 
 Live demo: https://fewshot-attack-detection-dauuspdsrqqofxg6rwcvi4.streamlit.app/
-Demo video: 
+Demo video: https://youtu.be/yP7TDMPw63o?si=ebHPVX9MT-OSB0lu
 
 ## Problem and research question
 

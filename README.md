@@ -1,7 +1,7 @@
 # Few-Shot Learning for Unknown Cyber Attack Detection
 
 CS-451 Artificial Intelligence | Track A (Research and Development) | IIUI
-Team: Kiran Ghafoor (team lead) and Aadila Asif
+Team: Kiran Ghafoor and Aadila Asif
 
 Live demo: https://fewshot-attack-detection-dauuspdsrqqofxg6rwcvi4.streamlit.app/
 Demo video: 
